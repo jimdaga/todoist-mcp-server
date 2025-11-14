@@ -1,0 +1,44 @@
+{
+  "name": "todoist-mcp-server",
+  "version": "0.1.0",
+  "description": "MCP server for Todoist integration - manage tasks, projects, and labels through Claude",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "todoist-mcp-server": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "prepare": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jimdaga/todoist-mcp-server.git"
+  },
+  "keywords": [
+    "mcp",
+    "todoist",
+    "ai",
+    "claude",
+    "model-context-protocol"
+  ],
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/jimdaga/todoist-mcp-server/issues"
+  },
+  "homepage": "https://github.com/jimdaga/todoist-mcp-server#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.22.0",
+    "dotenv": "^17.2.3",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}
